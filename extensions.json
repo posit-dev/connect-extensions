@@ -89,9 +89,9 @@
       "description": "Provides a way to interact with and query content using an LLM chat interface.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/chat-with-content",
       "latestVersion": {
-        "version": "0.0.8",
-        "released": "2026-10-15T15:45:11Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/chat-with-content%40v0.0.8/chat-with-content.tar.gz",
+        "version": "0.0.9",
+        "released": "2026-12-04T21:08:43Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/chat-with-content%40v0.0.9/chat-with-content.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredFeatures": [
           "OAuth Integrations"
@@ -103,6 +103,20 @@
         }
       },
       "versions": [
+        {
+          "version": "0.0.9",
+          "released": "2026-12-04T21:08:43Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/chat-with-content%40v0.0.9/chat-with-content.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredFeatures": [
+            "OAuth Integrations"
+          ],
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.10"
+            }
+          }
+        },
         {
           "version": "0.0.8",
           "released": "2026-10-15T15:45:11Z",
@@ -230,9 +244,9 @@
       "description": "This report uses the publisher’s API key to monitor a single piece of content. It checks whether the content is reachable, but does not validate its functionality. When scheduled to run regularly, it will send an email alert if the content becomes unreachable.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/content-health-monitor",
       "latestVersion": {
-        "version": "1.0.2",
-        "released": "2026-10-15T15:45:04Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/content-health-monitor%40v1.0.2/content-health-monitor.tar.gz",
+        "version": "1.0.3",
+        "released": "2026-12-04T21:08:45Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/content-health-monitor%40v1.0.3/content-health-monitor.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -244,6 +258,20 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.3",
+          "released": "2026-12-04T21:08:45Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/content-health-monitor%40v1.0.3/content-health-monitor.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            },
+            "quarto": {
+              "requires": "~=1.4"
+            }
+          }
+        },
         {
           "version": "1.0.2",
           "released": "2026-10-15T15:45:04Z",
@@ -337,9 +365,9 @@
       "description": "A FastAPI server that exposes tools to AI assistants over the Model Context Protocol (MCP), running on Connect. Its tools run as the signed-in viewer, using their Connect identity instead of an API key, and ship as demos you can replace with your own. Meant to be used with the Python Shiny: AI Chat with MCP Tools extension, but works with any MCP client.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/simple-mcp-server",
       "latestVersion": {
-        "version": "0.0.11",
-        "released": "2026-10-16T16:29:19Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-mcp-server%40v0.0.11/simple-mcp-server.tar.gz",
+        "version": "0.0.12",
+        "released": "2026-12-04T21:08:44Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-mcp-server%40v0.0.12/simple-mcp-server.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredFeatures": [
           "API Publishing",
@@ -352,6 +380,21 @@
         }
       },
       "versions": [
+        {
+          "version": "0.0.12",
+          "released": "2026-12-04T21:08:44Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-mcp-server%40v0.0.12/simple-mcp-server.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredFeatures": [
+            "API Publishing",
+            "OAuth Integrations"
+          ],
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            }
+          }
+        },
         {
           "version": "0.0.11",
           "released": "2026-10-16T16:29:19Z",
@@ -529,9 +572,9 @@
       "description": "Scan for security vulnerabilities in your published content on Connect using Posit Package Manager. View an overview of CVEs (Common Vulnerabilities and Exposures) across all your apps, and get guidance on upgrading affected packages.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/package-vulnerability-scanner",
       "latestVersion": {
-        "version": "3.0.7",
-        "released": "2026-10-15T15:42:27Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/package-vulnerability-scanner%40v3.0.7/package-vulnerability-scanner.tar.gz",
+        "version": "3.0.8",
+        "released": "2026-12-04T21:05:59Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/package-vulnerability-scanner%40v3.0.8/package-vulnerability-scanner.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredFeatures": [
           "API Publishing"
@@ -545,6 +588,22 @@
         }
       },
       "versions": [
+        {
+          "version": "3.0.8",
+          "released": "2026-12-04T21:05:59Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/package-vulnerability-scanner%40v3.0.8/package-vulnerability-scanner.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredFeatures": [
+            "API Publishing"
+          ],
+          "requiredEnvironment": {
+            "image": "",
+            "prebuilt": false,
+            "python": {
+              "requires": "~=3.9"
+            }
+          }
+        },
         {
           "version": "3.0.7",
           "released": "2026-10-15T15:42:27Z",
@@ -929,9 +988,9 @@
       "description": "A Python Shiny chat app that connects an LLM to tools over the Model Context Protocol (MCP), running on Connect. The tools run as the signed-in viewer, with their Connect permissions, not a shared key. Meant to be used with the FastAPI: MCP Server extension, but you can also point it at your own MCP server to build a chat over your own tools.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/simple-shiny-chat-with-mcp",
       "latestVersion": {
-        "version": "0.0.10",
-        "released": "2026-10-15T15:45:24Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-shiny-chat-with-mcp%40v0.0.10/simple-shiny-chat-with-mcp.tar.gz",
+        "version": "0.0.11",
+        "released": "2026-12-04T21:08:57Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-shiny-chat-with-mcp%40v0.0.11/simple-shiny-chat-with-mcp.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredFeatures": [
           "OAuth Integrations"
@@ -943,6 +1002,20 @@
         }
       },
       "versions": [
+        {
+          "version": "0.0.11",
+          "released": "2026-12-04T21:08:57Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/simple-shiny-chat-with-mcp%40v0.0.11/simple-shiny-chat-with-mcp.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredFeatures": [
+            "OAuth Integrations"
+          ],
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            }
+          }
+        },
         {
           "version": "0.0.10",
           "released": "2026-10-15T15:45:24Z",
@@ -1098,9 +1171,9 @@
       "description": "A Python script, scheduled to run on Connect, that imports and transforms data, saves the results as downloadable JSON and CSV files, and emails them on every run. A starting point for any recurring data job; swap in your own data source.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/script-python",
       "latestVersion": {
-        "version": "1.0.4",
-        "released": "2026-10-15T15:45:09Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/script-python%40v1.0.4/script-python.tar.gz",
+        "version": "1.0.5",
+        "released": "2026-12-04T21:08:45Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/script-python%40v1.0.5/script-python.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -1112,6 +1185,20 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.5",
+          "released": "2026-12-04T21:08:45Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/script-python%40v1.0.5/script-python.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.9"
+            },
+            "quarto": {
+              "requires": "~=1.4"
+            }
+          }
+        },
         {
           "version": "1.0.4",
           "released": "2026-10-15T15:45:09Z",
@@ -1246,9 +1333,9 @@
       "description": "A Quarto document that executes Python and R code.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/pqr",
       "latestVersion": {
-        "version": "0.1.5",
-        "released": "2026-10-15T15:45:07Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/pqr%40v0.1.5/pqr.tar.gz",
+        "version": "0.1.6",
+        "released": "2026-12-04T21:08:52Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/pqr%40v0.1.6/pqr.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -1263,6 +1350,23 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.6",
+          "released": "2026-12-04T21:08:52Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/pqr%40v0.1.6/pqr.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            },
+            "quarto": {
+              "requires": "~=1.4"
+            },
+            "r": {
+              "requires": "~=4.3"
+            }
+          }
+        },
         {
           "version": "0.1.5",
           "released": "2026-10-15T15:45:07Z",
@@ -1380,9 +1484,9 @@
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/quarto-stock-report-python",
       "category": "example",
       "latestVersion": {
-        "version": "1.0.7",
-        "released": "2026-10-15T15:45:05Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/quarto-stock-report-python%40v1.0.7/quarto-stock-report-python.tar.gz",
+        "version": "1.0.8",
+        "released": "2026-12-04T21:08:48Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/quarto-stock-report-python%40v1.0.8/quarto-stock-report-python.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -1394,6 +1498,20 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.8",
+          "released": "2026-12-04T21:08:48Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/quarto-stock-report-python%40v1.0.8/quarto-stock-report-python.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            },
+            "quarto": {
+              "requires": "~=1.4"
+            }
+          }
+        },
         {
           "version": "1.0.7",
           "released": "2026-10-15T15:45:05Z",
@@ -2059,9 +2177,9 @@
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/stock-dashboard-python",
       "category": "example",
       "latestVersion": {
-        "version": "1.0.4",
-        "released": "2026-10-15T15:45:08Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-dashboard-python%40v1.0.4/stock-dashboard-python.tar.gz",
+        "version": "1.0.5",
+        "released": "2026-12-04T21:08:51Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-dashboard-python%40v1.0.5/stock-dashboard-python.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -2070,6 +2188,17 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.5",
+          "released": "2026-12-04T21:08:51Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-dashboard-python%40v1.0.5/stock-dashboard-python.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.9"
+            }
+          }
+        },
         {
           "version": "1.0.4",
           "released": "2026-10-15T15:45:08Z",
@@ -2200,9 +2329,9 @@
       "description": "This stock report is generated using Python and Jupyter Notebook. It uses cached price data to generate a market performance summary intended to run daily after market close.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/stock-report-jupyter",
       "latestVersion": {
-        "version": "1.0.4",
-        "released": "2026-10-15T15:45:09Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-report-jupyter%40v1.0.4/stock-report-jupyter.tar.gz",
+        "version": "1.0.5",
+        "released": "2026-12-04T21:08:44Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-report-jupyter%40v1.0.5/stock-report-jupyter.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -2211,6 +2340,17 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.5",
+          "released": "2026-12-04T21:08:44Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/stock-report-jupyter%40v1.0.5/stock-report-jupyter.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.11"
+            }
+          }
+        },
         {
           "version": "1.0.4",
           "released": "2026-10-15T15:45:09Z",
@@ -2267,9 +2407,9 @@
       "description": "A Streamlit application makes it easy to transform your analysis into an interactive dashboard using Python so users can ask and answer questions in real-time, without having to touch any code.",
       "homepage": "https://github.com/posit-dev/connect-extensions/tree/main/extensions/top-5-income-share-streamlit",
       "latestVersion": {
-        "version": "1.0.3",
-        "released": "2026-10-15T15:45:07Z",
-        "url": "https://github.com/posit-dev/connect-extensions/releases/download/top-5-income-share-streamlit%40v1.0.3/top-5-income-share-streamlit.tar.gz",
+        "version": "1.0.4",
+        "released": "2026-12-04T21:08:47Z",
+        "url": "https://github.com/posit-dev/connect-extensions/releases/download/top-5-income-share-streamlit%40v1.0.4/top-5-income-share-streamlit.tar.gz",
         "minimumConnectVersion": "2025.04.0",
         "requiredEnvironment": {
           "python": {
@@ -2278,6 +2418,17 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.4",
+          "released": "2026-12-04T21:08:47Z",
+          "url": "https://github.com/posit-dev/connect-extensions/releases/download/top-5-income-share-streamlit%40v1.0.4/top-5-income-share-streamlit.tar.gz",
+          "minimumConnectVersion": "2025.04.0",
+          "requiredEnvironment": {
+            "python": {
+              "requires": "~=3.9"
+            }
+          }
+        },
         {
           "version": "1.0.3",
           "released": "2026-10-15T15:45:07Z",
