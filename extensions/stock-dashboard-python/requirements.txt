@@ -4,7 +4,7 @@ blinker==1.9.0
     # via flask
 certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.1.8 ; python_full_version < '3.10'
     # via flask
@@ -26,7 +26,9 @@ dash-table==5.0.0
     # via dash
 flask==3.0.3
     # via dash
-idna==3.20
+idna==3.20 ; python_full_version < '3.10'
+    # via requests
+idna==3.21 ; python_full_version >= '3.10'
     # via requests
 importlib-metadata==8.7.1 ; python_full_version < '3.10'
     # via
@@ -58,11 +60,13 @@ numpy==2.4.6 ; python_full_version == '3.11.*'
     # via pandas
 numpy==2.5.5 ; python_full_version >= '3.12'
     # via pandas
-packaging==26.3
+packaging==26.3 ; python_full_version < '3.10'
+    # via plotly
+packaging==26.4 ; python_full_version >= '3.10'
     # via plotly
 pandas==2.3.3 ; python_full_version < '3.11'
     # via -r requirements.in
-pandas==3.1.1 ; python_full_version >= '3.11'
+pandas==3.1.2 ; python_full_version >= '3.11'
     # via -r requirements.in
 plotly==5.24.1
     # via

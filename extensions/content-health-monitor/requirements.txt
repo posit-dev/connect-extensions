@@ -2,13 +2,13 @@
 #    scripts/bump-python-packages.sh
 asttokens==3.0.2
     # via stack-data
-babel==2.18.0
+babel==2.19.0
     # via great-tables
 certifi==2026.11.20
     # via requests
 cffi==2.1.1
     # via multimark
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.5.1
     # via
@@ -20,15 +20,15 @@ executing==2.3.0
     # via stack-data
 great-tables==1.2.0
     # via -r requirements.in
-idna==3.20
+idna==3.21
     # via requests
 importlib-metadata==10.2.0
     # via great-tables
 importlib-resources==7.1.0
     # via great-tables
-ipython==9.18.1
+ipython==9.19.1
     # via -r requirements.in
-ipython-pygments-lexers==1.1.1
+ipython-pygments-lexers==1.2.0
     # via ipython
 jedi==0.20.1
     # via ipython
@@ -44,9 +44,9 @@ numpy==2.4.6 ; python_full_version < '3.12'
     # via pandas
 numpy==2.5.5 ; python_full_version >= '3.12'
     # via pandas
-packaging==26.3
+packaging==26.4
     # via posit-sdk
-pandas==3.1.1
+pandas==3.1.2
     # via -r requirements.in
 parso==0.8.7
     # via jedi
@@ -91,7 +91,7 @@ tzdata==2026.6
     #   python-dateutil
 urllib3==2.8.0
     # via requests
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 websockets==17.4
     # via nokap

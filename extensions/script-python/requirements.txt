@@ -42,9 +42,9 @@ ipython==8.18.1 ; python_full_version < '3.10'
     # via ipykernel
 ipython==8.39.0 ; python_full_version == '3.10.*'
     # via ipykernel
-ipython==9.18.1 ; python_full_version >= '3.11'
+ipython==9.19.1 ; python_full_version >= '3.11'
     # via ipykernel
-ipython-pygments-lexers==1.1.1 ; python_full_version >= '3.11'
+ipython-pygments-lexers==1.2.0 ; python_full_version >= '3.11'
     # via ipython
 jedi==0.19.2 ; python_full_version < '3.10'
     # via ipython
@@ -112,13 +112,15 @@ numpy==2.5.5 ; python_full_version >= '3.12'
     # via
     #   palmerpenguins
     #   pandas
-packaging==26.3
+packaging==26.3 ; python_full_version < '3.10'
+    # via ipykernel
+packaging==26.4 ; python_full_version >= '3.10'
     # via ipykernel
 palmerpenguins==0.1.6
     # via -r requirements.in
 pandas==2.3.3 ; python_full_version < '3.11'
     # via palmerpenguins
-pandas==3.1.1 ; python_full_version >= '3.11'
+pandas==3.1.2 ; python_full_version >= '3.11'
     # via palmerpenguins
 parso==0.8.7
     # via jedi
@@ -128,7 +130,7 @@ platformdirs==4.4.0 ; python_full_version < '3.10'
     # via jupyter-core
 platformdirs==4.12.4 ; python_full_version == '3.10.*'
     # via jupyter-core
-platformdirs==4.14.8 ; python_full_version >= '3.11'
+platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via jupyter-core
 prompt-toolkit==3.0.52 ; python_full_version < '3.10'
     # via ipython
@@ -200,7 +202,7 @@ tornado==6.5.10 ; python_full_version < '3.11'
     # via
     #   ipykernel
     #   jupyter-client
-tornado==6.6.1 ; python_full_version >= '3.11'
+tornado==6.6.2 ; python_full_version >= '3.11'
     # via
     #   ipykernel
     #   jupyter-client
@@ -232,7 +234,7 @@ tzdata==2026.6
     # via
     #   pandas
     #   python-dateutil
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 zipp==3.23.1 ; python_full_version < '3.10'
     # via importlib-metadata

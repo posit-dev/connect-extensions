@@ -20,11 +20,11 @@ blinker==1.9.0
     # via streamlit
 cachetools==6.2.6 ; python_full_version < '3.10'
     # via streamlit
-cachetools==7.3.3 ; python_full_version >= '3.10'
+cachetools==7.3.6 ; python_full_version >= '3.10'
     # via streamlit
 certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 click==8.1.8 ; python_full_version < '3.10'
     # via streamlit
@@ -36,7 +36,9 @@ gitdb==4.0.12
     # via gitpython
 gitpython==3.2.1
     # via streamlit
-idna==3.20
+idna==3.20 ; python_full_version < '3.10'
+    # via requests
+idna==3.21 ; python_full_version >= '3.10'
     # via requests
 jinja2==3.1.6
     # via
@@ -52,7 +54,7 @@ markupsafe==3.0.4
     # via jinja2
 narwhals==2.21.0 ; python_full_version < '3.10'
     # via altair
-narwhals==2.29.0 ; python_full_version >= '3.10'
+narwhals==2.30.0 ; python_full_version >= '3.10'
     # via altair
 numpy==2.0.2 ; python_full_version < '3.10'
     # via
@@ -78,7 +80,7 @@ packaging==25.0 ; python_full_version < '3.10'
     # via
     #   altair
     #   streamlit
-packaging==26.3 ; python_full_version >= '3.10'
+packaging==26.4 ; python_full_version >= '3.10'
     # via
     #   altair
     #   streamlit
@@ -86,7 +88,7 @@ pandas==2.3.3 ; python_full_version < '3.11'
     # via
     #   -r requirements.in
     #   streamlit
-pandas==3.1.1 ; python_full_version >= '3.11'
+pandas==3.1.2 ; python_full_version >= '3.11'
     # via
     #   -r requirements.in
     #   streamlit
@@ -152,7 +154,7 @@ toml==0.10.2
     # via streamlit
 tornado==6.5.10 ; python_full_version < '3.11'
     # via streamlit
-tornado==6.6.1 ; python_full_version >= '3.11'
+tornado==6.6.2 ; python_full_version >= '3.11'
     # via streamlit
 typing-extensions==4.16.0
     # via
