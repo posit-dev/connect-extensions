@@ -25,7 +25,7 @@ on:
         description: "JSON array of extension names that have passed all tests"
         value: ${{ jobs.collect-results.outputs.successful_extensions }}
     secrets:
-      CONNECT_LICENSE:
+      CONNECT_LICENSE_TESTING:
         required: true
 
 jobs:
@@ -169,7 +169,7 @@ jobs:
         with:
           extension-name: ${{ matrix.extension }}
           connect-version: ${{ matrix.connect_version }}
-          connect-license: ${{ secrets.CONNECT_LICENSE }}
+          connect-license: ${{ secrets.CONNECT_LICENSE_TESTING }}
 
       # Upload the test report XML files as artifacts for use by downstream jobs
       - uses: actions/upload-artifact@v6
