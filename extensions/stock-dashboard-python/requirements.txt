@@ -28,16 +28,14 @@ flask==3.0.3
     # via dash
 idna==3.20 ; python_full_version < '3.10'
     # via requests
-idna==3.21 ; python_full_version >= '3.10'
+idna==3.22 ; python_full_version >= '3.10'
     # via requests
 importlib-metadata==8.7.1 ; python_full_version < '3.10'
     # via
     #   dash
     #   flask
 importlib-metadata==9.0.1 ; python_full_version == '3.10.*'
-    # via
-    #   dash
-    #   flask
+    # via dash
 importlib-metadata==10.2.0 ; python_full_version >= '3.11'
     # via dash
 itsdangerous==2.2.0
@@ -102,7 +100,7 @@ tzdata==2026.6
     #   python-dateutil
 urllib3==2.6.3 ; python_full_version < '3.10'
     # via requests
-urllib3==2.8.0 ; python_full_version >= '3.10'
+urllib3==2.8.1 ; python_full_version >= '3.10'
     # via requests
 werkzeug==3.0.6
     # via

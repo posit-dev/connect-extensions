@@ -18,7 +18,7 @@ matplotlib==3.11.2
     # via plotnine
 mizani==0.14.6
     # via plotnine
-narwhals==2.30.0 ; python_full_version >= '3.14' or sys_platform != 'emscripten'
+narwhals==2.31.0 ; python_full_version >= '3.14' or sys_platform != 'emscripten'
     # via formulaic
 numpy==2.4.6 ; python_full_version < '3.12'
     # via
@@ -60,7 +60,7 @@ pillow==13.0.0
     # via matplotlib
 plotnine==0.15.9
     # via -r requirements.in
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 python-dateutil==4.0.0
     # via

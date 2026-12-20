@@ -18,7 +18,7 @@ comm==0.2.3
     # via ipykernel
 debugpy==1.8.21 ; python_full_version < '3.10'
     # via ipykernel
-debugpy==1.8.22 ; python_full_version >= '3.10'
+debugpy==1.8.23 ; python_full_version >= '3.10'
     # via ipykernel
 decorator==5.3.2 ; python_full_version < '3.11'
     # via ipython
@@ -48,7 +48,7 @@ ipython-pygments-lexers==1.2.0 ; python_full_version >= '3.11'
     # via ipython
 jedi==0.19.2 ; python_full_version < '3.10'
     # via ipython
-jedi==0.20.1 ; python_full_version >= '3.10'
+jedi==0.20.2 ; python_full_version >= '3.10'
     # via ipython
 jsonschema==4.25.1 ; python_full_version < '3.10'
     # via nbformat
@@ -122,7 +122,9 @@ pandas==2.3.3 ; python_full_version < '3.11'
     # via palmerpenguins
 pandas==3.1.2 ; python_full_version >= '3.11'
     # via palmerpenguins
-parso==0.8.7
+parso==0.8.7 ; python_full_version < '3.10'
+    # via jedi
+parso==0.8.8 ; python_full_version >= '3.10'
     # via jedi
 pexpect==4.9.0 ; (python_full_version < '3.10' and sys_platform == 'emscripten') or (sys_platform != 'emscripten' and sys_platform != 'win32')
     # via ipython
@@ -130,7 +132,7 @@ platformdirs==4.4.0 ; python_full_version < '3.10'
     # via jupyter-core
 platformdirs==4.12.4 ; python_full_version == '3.10.*'
     # via jupyter-core
-platformdirs==4.14.9 ; python_full_version >= '3.11'
+platformdirs==4.16.0 ; python_full_version >= '3.11'
     # via jupyter-core
 prompt-toolkit==3.0.52 ; python_full_version < '3.10'
     # via ipython
@@ -168,7 +170,7 @@ pywin32==312 ; python_full_version < '3.10' and platform_python_implementation !
     # via jupyter-core
 pyyaml==6.0.3 ; python_full_version < '3.10'
     # via -r requirements.in
-pyyaml==6.0.4 ; python_full_version >= '3.10'
+pyyaml==6.0.5 ; python_full_version >= '3.10'
     # via -r requirements.in
 pyzmq==27.3.0
     # via
